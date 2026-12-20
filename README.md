@@ -1,6 +1,7 @@
 # Hydrostatic Fluid Pressure & Archimedes Buoyancy Checker
 
-**Student:** REYES, Cristina Marie  
+**Student:** REYES, Cristina Marie 
+**Program:** Bachelor of Science in Computer Engineering, 1st year
 **Course:** Programming Logic and Design (CpE & ECE)  
 **Programming Language:** Java  
 **Project Type:** Object-Oriented Programming (OOP)
