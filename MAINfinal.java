@@ -1,5 +1,3 @@
-package hydrostaticbuoyancy;
-
 import java.util.Scanner;
 
 public class MAINfinal {
